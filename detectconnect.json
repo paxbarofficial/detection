@@ -1,5 +1,5 @@
 {
-  "totalpengguna": 247,
+  "totalpengguna": 248,
   "users": {
     "6283830646779": {
       "nama": "Unknown",
@@ -1235,6 +1235,11 @@
       "nama": "No Name",
       "number": "62851xxx440631",
       "connected": "15/6/2026, 22.49.15 WITA"
+    },
+    "6282372593293": {
+      "nama": "No Name",
+      "number": "62823xxx593293",
+      "connected": "16/6/2026, 16.23.13 WITA"
     }
   }
 }
